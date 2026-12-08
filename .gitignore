@@ -1,0 +1,9 @@
+node_modules/
+frontend/dist/
+backend/.venv/
+backend/__pycache__/
+backend/data/*.sqlite3*
+backend/media/uploads/*
+!backend/media/uploads/.gitkeep
+.env
+*.log
